@@ -1,0 +1,13 @@
+com\springcloud\ai\system\config\SecurityConfig.class
+com\springcloud\ai\system\service\UserService.class
+com\springcloud\ai\system\SystemApplication.class
+com\springcloud\ai\system\controller\AuthController.class
+com\springcloud\ai\system\repository\UserRepository.class
+com\springcloud\ai\system\vo\UserVO.class
+com\springcloud\ai\system\vo\LoginVO.class
+com\springcloud\ai\system\entity\User.class
+com\springcloud\ai\system\service\AuthService.class
+com\springcloud\ai\system\dto\RegisterDTO.class
+com\springcloud\ai\system\dto\LoginDTO.class
+com\springcloud\ai\system\exception\GlobalExceptionHandler.class
+com\springcloud\ai\system\filter\JwtAuthenticationFilter.class

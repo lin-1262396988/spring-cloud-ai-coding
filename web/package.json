@@ -1,0 +1,32 @@
+{
+  "name": "spring-cloud-ai-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spring Cloud AI Coding Frontend",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "core-js": "^3.33.0",
+    "element-ui": "^2.15.14",
+    "vue": "^2.7.15",
+    "vue-router": "^3.6.5",
+    "vuex": "^3.6.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue2": "^2.3.1",
+    "sass": "^1.69.0",
+    "sass-loader": "^13.3.2",
+    "vite": "^4.5.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
